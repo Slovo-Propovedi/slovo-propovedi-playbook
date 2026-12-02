@@ -18,7 +18,7 @@ slovo_xprem_enabled: true
 slovo_xprem_identifier: "slovo-xprem"
 
 # Pinned upstream release (the project publishes signed images to GHCR).
-slovo_xprem_version: "v3.2.6"
+slovo_xprem_version: "v3.2.8"
 
 # The hostname at which xprem is served (e.g. ota.example.com).
 # This is also the server's BASE_URL. The mobile app's `updates.url` is
