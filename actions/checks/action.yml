@@ -26,7 +26,7 @@ runs:
     # Cache them, keyed on requirements.yml, and skip re-fetching (no
     # --force) whenever the cache already satisfies what's declared.
     - name: Cache Galaxy roles and collections
-      uses: actions/cache@v4
+      uses: actions/cache@v6
       with:
         path: |
           roles/galaxy
