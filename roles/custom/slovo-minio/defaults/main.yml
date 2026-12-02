@@ -18,7 +18,7 @@ slovo_minio_enabled: true
 # The identifier used for the container name and the systemd service name.
 slovo_minio_identifier: "slovo-minio"
 
-slovo_minio_version: "RELEASE.2026-10-26T00-00-00Z"
+slovo_minio_version: "RELEASE.2026-11-12T00-00-00Z"
 
 # The hostname at which the slovo-minio API is served (e.g. minio.example.com).
 slovo_minio_hostname: ''
